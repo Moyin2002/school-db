@@ -121,7 +121,7 @@ if(isset($_GET['edit'])){
                     </select>
                 </div>
                 <div class="col-md-6">
-                    <label>Time Slot</label>
+                    <label>Time</label>
                     <input type="text" name="time_slot" class="form-control" 
                            placeholder="e.g., 8:00 AM - 10:00 AM" 
                            value="<?php echo $edit_entry ? $edit_entry['time_slot'] : ''; ?>" required>
@@ -146,7 +146,7 @@ if(isset($_GET['edit'])){
             <div class="mb-3">
                 <label>Venue</label>
                 <input type="text" name="venue" class="form-control" 
-                       placeholder="e.g., Room 101" 
+                       placeholder="e.g., Venue 101" 
                        value="<?php echo $edit_entry ? $edit_entry['venue'] : ''; ?>" required>
             </div>
 

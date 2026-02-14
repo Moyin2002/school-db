@@ -62,7 +62,7 @@ $result = $conn->query("SELECT * FROM timetable ORDER BY FIELD(day,'Monday','Tue
 <div class="dashboard-container">
 
     <div class="text-center mb-4">
-        <h2>Welcome, <?php echo $_SESSION['full_name']; ?> 👋</h2>
+        <h2>Welcome, <?php echo $_SESSION['full_name']; ?></h2>
         <p>Your Semester Timetable</p>
     </div>
 
